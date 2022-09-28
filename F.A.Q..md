@@ -1,5 +1,3 @@
-## FAQ
-
 **Q. Is LightAPRS-W 2.0 upgraded version of LightAPRS-W 1.0?**
 
 **A.** Exactly. Basic differences between LightAPRS-W 1.0 and LightAPRS-W 2.0 are:
