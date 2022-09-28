@@ -8,12 +8,16 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 * **Super capacitors.** Optimum capacity for super caps is 3V 5F (especially for winter). Get two and connect them in series. [https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D](https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D)
 
-XXX
+![image](https://user-images.githubusercontent.com/48382675/192879427-0510856d-0d6e-4014-8399-9c0fc43afe9a.png)
 
 * **36 inch Clear Party Balloons**. They are very cheap, durable and clear so radiation friendly, does not absorb too much heat. Also easy to attach (weld) balloons and seal filling tube with a heat sealer. 
  [https://www.aliexpress.com/item/32699218436.html](https://www.aliexpress.com/item/32699218436.html) 
 
 ![](https://picoballoonist.files.wordpress.com/2018/05/pico-balloonist-pbf11-seffaf-balon.jpg?w=640&h=853)
+
+* **32 inch Sphere Balloons** https://yokohamaballoon.com/products/sphere-balloon32inch?variant=41763086729369
+
+![image](https://user-images.githubusercontent.com/48382675/192880008-6bce9e3e-55f2-4d8d-808a-510ad0c13230.png)
 
 * **SBS-13.** If you are looking for a professional envelope for higher altitudes (up to 14.000 meters) than check out [Scientific Balloons Solutions](https://www.scientificballoonsolutions.com/products/) products. 
 
@@ -35,7 +39,7 @@ Before filling the balloons, you should decide how much helium you need to put i
 
 Let's assume it's 20 grams. So two of your balloons together should lift at least 25 grams. Why? Because for ascending you need at least 5 grams free lift.
 
-![](https://picoballoonist.files.wordpress.com/2018/10/pico-balloonist-pbf14-weight.jpg?w=640)
+![image](https://user-images.githubusercontent.com/48382675/192880330-823940b9-62e3-4027-8597-5ccfda51b638.png)
 
 But 5 grams free lift is risky if your launch side is surrounded by high trees and there is a strong side wind. So 10 gram free lift is better. This means your balloons should lift 20 + 10 = 30 grams. If you use 2 balloons, every balloon should lift 30 / 2 = 15 grams each.
 
