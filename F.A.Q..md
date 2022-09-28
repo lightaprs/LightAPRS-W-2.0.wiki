@@ -11,6 +11,10 @@
 
 ![image](https://user-images.githubusercontent.com/48382675/192885392-4adafc42-12e8-4a17-84ce-a35533ae19ce.png)
 
+**Q. Can you share dimensioning for the mounting holes?**
+
+![image](https://user-images.githubusercontent.com/48382675/192889361-cfa1834f-2aa4-41f9-bb69-d01de96c1169.png)
+
 **Q. What is Pico Balloon?**
 
 **A.** A pico balloon is a small beacon tied to a relatively normal balloon filled with helium or hydrogen. The beacon is very light and can contain various sensors measuring basic atmospheric variables – there are no limits to your creativity. The data is obtained by radio transmission using unlicensed or licensed bands. When inflated correctly, the balloon can rise up to 10 kilometers (with party balloons), where it floats and drifts with the air streams. A pico balloon presents a very interesting challenge for makers – be it working with the limited weight, limited power options or radio communication. Join https://groups.io/g/picoballoon mail group to learn more about the pico balloon hobby.
@@ -29,11 +33,27 @@ A. No you don't. Since pico balloons are very small and light, you are FAA 101 e
 
 **A.** Yes it's. LightAPRS-W 2.0's VHF (APRS) radio module supports 144 to 146 MHz and software (open source) automatically change APRS region settings based on GPS location.
 
-![image](https://user-images.githubusercontent.com/48382675/192885945-5a0397b5-eaa0-40b6-b059-10a13d76e7b8.png)
+![image](https://user-images.githubusercontent.com/48382675/192888026-8a426cf0-b3a2-4cb1-bb3c-9c54d86ee520.png)
 
 **Q. What about power consumption? Lower then LightAPRS-W 1.0?**
 
 **A.** Yes, in fact much lower. Our VHF radio module draw very little current even transmitting (~100mA) So a small (5 V, 50 mA) solar panel and two serial connected super caps (3V, 3.3F) enough to power it.
+
+**Q. I'm interested in pico balloon flights but I have no experience. What kind of balloon, solar panel, capacitor, etc. should I use?**
+
+A. Please check out our wiki page Tips & Tricks for Pico Balloons:  https://github.com/lightaprs/LightAPRS-W-2.0/wiki/Tips-&-Tricks-for-Pico-Balloons
+
+**Q. What kind of antenna do i need to use on LightAPRS-W 2.0?**
+
+A. You can use any type. For airborne projects (such as pico balloons) we suggest quarter wave monopole antenna for VHF (2m APRS) because this makes your payload lighter. So just cut a light 50 cm. wire and solder it to antenna footprint (VHF) Since your payload is airborne and wavelength is 2 meters, you don't need a wire for ground.
+
+But for HF length the antenna depends on your band chosen for WSPR. For example if it is 20 meters, you need 5m for TX RF output and 5m for ground. Tie one end to the balloon and solder the other end to the ground plane of the PCB. Then solder another 5m of wire to the TX RF output on the PCB, and let it hang below.
+
+![image](https://user-images.githubusercontent.com/48382675/192888954-e103b629-980a-4b98-90e4-9934a5a5e08a.png)
+
+During 20m WSPR tests on a pico balloon, we experienced LightAPRS-W 2.0 beacons heard from 7.000 km. away as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/192887200-33d97bda-0df0-4f3c-b0cc-fabb42e389f9.png)
 
 ## Support
 
