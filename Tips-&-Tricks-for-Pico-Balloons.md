@@ -1,8 +1,10 @@
 If you want to launch a pico balloon and circumnavigate around the world, following tips & tricks will be useful :)
 
+Also we suggest you to subscribe Amateur Radio Pico-Ballooning Mail Group (https://groups.io/g/picoballoon) You can find hundreds of useful information regarding pico balloon hobby.
+
 ### Required Tools & Materials
 
-* **A tracker.** We recommend [LightAPRS-W](http://shop.qrp-labs.com/aprs) :)
+* **A tracker.** We recommend [LightAPRS-W](http://shop.qrp-labs.com/aprs/lightaprsw2) :)
 
 * **A lightweight solar panel** https://www.digikey.com/en/products/detail/powerfilm-inc/MPT4-8-75/9559471
 
@@ -32,6 +34,8 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 * **Very thin & light wire**. For antennas and connections.
 
 ### How to Fill The Balloons
+
+Also check out this guide: https://www.dropbox.com/s/6zvbv4qg16p0305/U4B%20construction%20notesfc.docx?dl=0
 
 **Payload Weight & Free Lift**
 
