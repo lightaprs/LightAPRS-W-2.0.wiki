@@ -41,7 +41,7 @@ A. No you don't. Since pico balloons are very small and light, you are FAA 101 e
 
 A. Please check out our wiki page Tips & Tricks for Pico Balloons:  https://github.com/lightaprs/LightAPRS-W-2.0/wiki/Tips-&-Tricks-for-Pico-Balloons
 
-**Q. I don't want to use HF (WSPR), can I disable it?
+**Q. I don't want to use HF (WSPR), can I disable it?**
 
 A. Yes you can disable the WSPR setting following variable to a higher value than the input voltage:
 
