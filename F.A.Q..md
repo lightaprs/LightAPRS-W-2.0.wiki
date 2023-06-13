@@ -41,9 +41,19 @@ A. No you don't. Since pico balloons are very small and light, you are FAA 101 e
 
 A. Please check out our wiki page Tips & Tricks for Pico Balloons:  https://github.com/lightaprs/LightAPRS-W-2.0/wiki/Tips-&-Tricks-for-Pico-Balloons
 
+**Q. I don't want to use HF (WSPR), can I disable it?
+
+A. Yes you can disable the WSPR setting following variable to a higher value than the input voltage:
+
+_float     WsprBattMin=**4.0**;//min Volts for HF (WSPR) radio module to transmit (TX) ~10 mW_
+
+For example if you set it as 10 Volts as follows, and your power supply is lower than 10 Volts, WSPR is always disabled.
+
+_float     WsprBattMin=**10.0**;//min Volts for HF (WSPR) radio module to transmit (TX) ~10 mW_
+
 **Q. What kind of antenna do i need to use on LightAPRS-W 2.0?**
 
-A. You can use any type. For airborne projects (such as pico balloons) we suggest quarter wave monopole antenna for VHF (2m APRS) because this makes your payload lighter. So just cut a light 50 cm. wire and solder it to antenna footprint (VHF) Since your payload is airborne and wavelength is 2 meters, you don't need a wire for ground.
+A. You can use any type. For airborne projects (such as pico balloons) we suggest quarter wave monopole antenna for VHF (2m APRS) because this makes your payload lighter. So just cut a light 50 cm. wire and solder it to antenna footprint (VHF) Since your payload is airborne and wavelength is 2 meters, you don't need an extra wire for ground if HF antenna and its ground wire already connected. (If you disable HF and not connect any antenna wire for HF, you should connect 50 cm. wire to HF ground.)
 
 But for HF length the antenna depends on your band chosen for WSPR. For example if it is 20 meters, you need 5m for TX RF output and 5m for ground. Tie one end to the balloon and solder the other end to the ground plane of the PCB. Then solder another 5m of wire to the TX RF output on the PCB, and let it hang below.
 
