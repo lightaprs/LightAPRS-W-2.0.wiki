@@ -25,8 +25,6 @@ A. No you don't. Since pico balloons are very small and light, you are FAA 101 e
 
 **A.** Not anymore. Thanks to public LoRaWAN networks such as [TTN](https://www.thethingsnetwork.org/) (The Things Network) and [Helium.com](https://www.helium.com/) and our LoRa Tracker https://github.com/lightaprs/LightTracker-1.0 
 
-(Also if you have an HAM license, also check out our APRS Tracker : https://github.com/lightaprs/LightAPRS-1.0)
-
 **Q. Is LightAPRS-W 2.0 frequency agile like LightAPRS-W 1.0?**
 
 **A.** Yes it's. LightAPRS-W 2.0's VHF (APRS) radio module supports 144 to 146 MHz and software (open source) automatically change APRS region settings based on GPS location.
