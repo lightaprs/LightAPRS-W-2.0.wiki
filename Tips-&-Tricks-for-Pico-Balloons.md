@@ -4,7 +4,7 @@ Also we suggest you to subscribe Amateur Radio Pico-Ballooning Mail Group (https
 
 ### Required Tools & Materials
 
-* **A tracker.** We recommend [LightAPRS-W](http://shop.qrp-labs.com/aprs/lightaprsw2) :)
+* **A tracker.** We recommend [LightAPRS-W 2.0](http://shop.qrp-labs.com/aprs/lightaprsw2) :)
 
 * **A lightweight solar panel** https://www.digikey.com/en/products/detail/powerfilm-inc/MPT4-8-75/9559471
 
