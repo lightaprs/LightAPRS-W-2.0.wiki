@@ -71,4 +71,4 @@ Burst Calculator: https://sondehub.org/calc/
 
 ## Support
 
-If you have any questions or need supoort, please contact support@lightaprs.com
+If you have any questions or need support, please contact support@lightaprs.com
