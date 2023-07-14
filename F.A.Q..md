@@ -2,10 +2,10 @@
 
 **A.** Exactly. Basic differences between LightAPRS-W 1.0 and LightAPRS-W 2.0 are:
 - LightAPRS-W 2.0 is lighter and smaller. (~5 grams lighter than LightAPRS-W 1.0)
-- LightTracker has a faster CPU and Flash/Ram doubled
-- LightTracker does not need CH3G0G driver for USB serial port.
-- LightTracker does not need to configure Board Manager (such as MightyCore) for Arduino.
-- LightTracker has a better regulator (wider input voltage range) 
+- LightAPRS-W 2.0 has a faster CPU and Flash/Ram doubled
+- LightAPRS-W 2.0 does not need CH3G0G driver for USB serial port.
+- LightAPRS-W 2.0 does not need to configure Board Manager (such as MightyCore) for Arduino.
+- LightAPRS-W 2.0 has a better regulator (wider input voltage range) 
 
 ![image](https://user-images.githubusercontent.com/48382675/192885392-4adafc42-12e8-4a17-84ce-a35533ae19ce.png)
 
