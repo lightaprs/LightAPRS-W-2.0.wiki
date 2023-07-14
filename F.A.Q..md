@@ -31,7 +31,7 @@ A. No you don't. Since pico balloons are very small and light, you are FAA 101 e
 
 ![image](https://user-images.githubusercontent.com/48382675/192888026-8a426cf0-b3a2-4cb1-bb3c-9c54d86ee520.png)
 
-**Q. What about power consumption? Lower then LightAPRS-W 1.0?**
+**Q. What about power consumption? Lower than LightAPRS-W 1.0?**
 
 **A.** Yes, in fact much lower. Our VHF radio module draw very little current even transmitting (~100mA) So a small (5 V, 50 mA) solar panel and two serial connected super caps (3V, 3.3F) enough to power it.
 
