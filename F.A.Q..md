@@ -7,8 +7,6 @@
 - LightAPRS-W 2.0 does not need to configure Board Manager (such as MightyCore) for Arduino.
 - LightAPRS-W 2.0 has a better regulator (wider input voltage range) 
 
-![image](https://user-images.githubusercontent.com/48382675/192885392-4adafc42-12e8-4a17-84ce-a35533ae19ce.png)
-
 **Q. Can you share dimensioning for the mounting holes?**
 
 ![image](https://user-images.githubusercontent.com/48382675/192889361-cfa1834f-2aa4-41f9-bb69-d01de96c1169.png)
